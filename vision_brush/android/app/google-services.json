@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1014958860063",
+    "firebase_url": "https://visionbrush-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "visionbrush",
+    "storage_bucket": "visionbrush.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014958860063:android:37011ec27b35695f61b22a",
+        "android_client_info": {
+          "package_name": "com.example.vision_brush"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1014958860063-705hnpq9uppjrkhno7pdag9l7vcpbefq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vision_brush",
+            "certificate_hash": "cfd3682c525331e68980c7da66c21dfbac7e85cf"
+          }
+        },
+        {
+          "client_id": "1014958860063-c9qmmst76emivrnmka4e6qpjoil123ln.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZaSLynDd_Dnm9WcLMlYGw9C5YQCNyZ-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1014958860063-c9qmmst76emivrnmka4e6qpjoil123ln.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
